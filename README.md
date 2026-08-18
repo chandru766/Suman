@@ -1,4 +1,4 @@
-# Hello, I'm Suman 👋
+# Hello, I'm Chandrasekar L 👋
 
 💻 Cybersecurity Learner | CPT4 (Red Team) Student  
 🔐 Aspiring Penetration Tester / SOC Analyst  
