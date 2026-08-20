@@ -1,10 +1,21 @@
 <div align="center">
 
-# CHANDRASEKAR L
+<p>
+<img src="https://img.shields.io/badge/Nmap-Scanning-2E86AB?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/Burp%20Suite-Web%20Security-F06A2A?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/Wireshark-Analysis-1679A7?style=flat-square" height="22">
+&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Metasploit-Exploitation-1679A7?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/Wazuh-SIEM-025E73?style=flat-square" height="22">
+<img src="https://img.shields.io/badge/Splunk-SIEM-000000?style=flat-square" height="22">
+</p>
+
+# 🛡️ CHANDRASEKAR L
 
 ### Cybersecurity | VAPT Analyst | SOC Analyst| Network Security
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=00BFFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Professional+in+Training;VAPT+%7C+Web+Application+Security;SOC+%7C+SIEM+%7C+Threat+Detection;Red+Team+%7C+Blue+Team;Learn+%7C+Practice+%7C+Secure" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1200&color=00BFFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Professional+in+Training;VAPT+Analyst+%7C+Web+Application+Security;SOC+Analyst+%7C+SIEM+%7C+Threat+Detection;Red+Team+%7C+Blue+Team;Learn+%7C+Practice+%7C+Secure" />
 
 <br>
 
