@@ -8,11 +8,11 @@
 
 <br>
 
-<a href="https://linkedin.com/in/yourprofile">
+<a href="https://www.linkedin.com/in/chandrasekarcyber/">
 <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
 </a>
 &nbsp;
-<a href="mailto:yourmail@gmail.com">
+<a href="chandrasekarlsekar11@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white">
 </a>
 
